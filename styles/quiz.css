@@ -1,0 +1,9 @@
+form{
+    background-color: bisque;
+    height: max-content;
+}
+#fsIntereses, #fsEstaciones{
+    background-color: aliceblue;
+    width: 40%;
+    display: inline;
+}

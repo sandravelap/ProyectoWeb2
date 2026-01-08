@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="../styles/index.css">
+    <link rel="stylesheet" href="../styles/almacenamiento.css">
+    <link rel="stylesheet" href="../styles/quiz.css">
+    
+</head>
+
+<body>
+    <header>
+        <div id="textoHeader">
+            <h1>Casos de uso</h1>
+            <h3>¿Para qué?</h3>
+        </div>
+        <div id="imgHeader">
+            <img src="../media/bigData.jpg" alt="Imagen del header">
+        </div>
+        
+    </header>
+    <main>
+        <form action="">
+            <fieldset>
+                <legend>Mi formulario guay:</legend>
+                <label for="inputName">Introduce tu nombre: </label>
+                <input type="text" name="" id="inputName" placeholder="Nombre">
+                <br>
+                <label for="">Introduce tu contraseña</label>
+                <input type="password" name="" id="">
+                <br>
+                <label for="">Introduce tu fecha de nacimiento</label>
+                <input type="date" name="" id="">
+                <br>
+                <label for="">Introduce tu color favorito</label>
+                <input type="color" name="" id="">
+                <br>
+                <label for="">Tu email:</label>
+                <input type="email" name="" id="" placeholder="tu@email.com"><br>
+                <label for="">Tu instituto:</label><br>
+                <input type="text" name="" id="" value="IES San Alberto Magno">
+                <br>
+                <label for="">Introduce tu telefono fijo:</label><br>
+                <input type="tel" name="" id="" pattern="[8-9]{1}[0-9]{8}">
+                <label for="">DNI</label>
+                <input type="text" name="" id="" pattern="[0-9]{8}[A-Za-z]{1}">
+                <br>
+                <fieldset id="fsIntereses">
+                    <legend>Marca tus intereses</legend>
+                    <input type="checkbox" name="intereses" id="" value="EsquiarValue">
+                    <label for="">Esquiar</label><br>
+                    <input type="checkbox" name="intereses" id="">
+                    <label for="">Equitación</label><br>
+                    <input type="checkbox" name="intereses" id="">
+                    <label for="">Alterofilia</label><br>
+                </fieldset>
+                <fieldset id="fsEstaciones">
+                    <legend>Tu estación del año favorita: </legend>
+                    <input type="radio" name="estaciones" id="">
+                    <label for="">Verano</label><br>
+                    <input type="radio" name="estaciones" id="">
+                    <label for="">Invierno</label><br>
+                    <input type="radio" name="estaciones" id="">
+                    <label for="">Otoño</label><br>
+                    <input type="radio" name="estaciones" id="">
+                    <label for="">Primavera</label><br>
+                </fieldset>
+                <label for="">Provincia de residencia: </label>
+                <select name="" id="">
+                    <!--value es el valor del select que se envía con el formulario-->
+                    <!--El texto entre etiquetas option es lo que ve el usuario-->
+                    <option value="Hu">Huesca</option>
+                    <option value="Te">Teruel</option>
+                    <option value="Za">Zaragoza</option>
+                </select>
+                <br><br>
+                <button id="btnComprobar">Comprobar</button>
+                <input type="submit" value="Enviar">
+                <input type="reset" value="Limpiar">
+            </fieldset>
+        </form>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+<script src="../code/quiz.js"></script>
+</html>

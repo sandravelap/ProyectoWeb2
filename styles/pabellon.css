@@ -1,0 +1,24 @@
+body{
+    height: 100vh;
+
+}
+header{
+    height: 20%;
+    background-color: bisque;
+}
+main{
+    height: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+        background-image: radial-gradient(circle, rgba(255, 255, 255, 0.5), rgba(255, 255, 255,0.5)),
+        url(../media/pabellon.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+}
+button{
+    margin: 50px;
+}
+footer{
+    height:20%;
+}
